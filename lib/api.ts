@@ -44,6 +44,7 @@ export type ClusterEvent = {
   event_type: string;
   strike: number;
   change_value: number;
+  distance_from_spot?: number | null;
   notes?: string | null;
 };
 

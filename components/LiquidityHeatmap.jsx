@@ -135,7 +135,7 @@ export default function LiquidityHeatmap({ initialDate }) {
 
     intervalId = setInterval(() => {
       fetchHeatmap();
-    }, 10_000);
+    }, 30_000);
 
     return () => {
       cancelled = true;
